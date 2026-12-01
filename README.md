@@ -112,7 +112,7 @@ This is why a switch can occasionally take a few seconds longer.
 (`192.168.10.2`, prefix `24`) are used.
 
 ```ini
-# LAN Switch settings
+
 LanIp=192.168.10.2
 LanPrefix=24
 ```

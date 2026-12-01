@@ -107,7 +107,7 @@ namespace LanSwitchApp
             {
                 File.WriteAllText(FilePath,
                     "" +
-                    "# Static IPv4 address and prefix used by LAN Mode.\r\n" +
+                    "" +
                     "LanIp=" + LanIp + "\r\n" +
                     "LanPrefix=" + LanPrefix + "\r\n");
                 return true;

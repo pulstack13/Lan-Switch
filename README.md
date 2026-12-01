@@ -56,9 +56,8 @@ The output is `dist\LanSwitchApp.exe`. The build embeds `src\app.ico` and
 
 Current version: **1.0.0** — see [CHANGELOG.md](CHANGELOG.md) for details.
 
-Tagged builds are packaged automatically by GitHub Actions. Download the latest
-`LanSwitch-v*-win-x64.zip` from the [Releases](../../releases/latest) page, verify it with
-`SHA256SUMS.txt`, extract it and run `LanSwitchApp.exe`.
+Tagged builds are published automatically by GitHub Actions. Download `LanSwitchApp.exe`
+from the [Releases](../../releases/latest) page and run it.
 
 ## Usage
 

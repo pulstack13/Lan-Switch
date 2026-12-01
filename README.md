@@ -1,5 +1,9 @@
 # LAN Switch
 
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-lightgrey)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 A small Windows desktop utility that switches a **wired Ethernet adapter** between two
 common configurations with one click:
 
@@ -49,6 +53,14 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 The output is `dist\LanSwitchApp.exe`. The build embeds `src\app.ico` and
 `src\app.manifest` (which contains the `requireAdministrator` setting).
+
+## Releases
+
+Current version: **1.0.0** — see [CHANGELOG.md](CHANGELOG.md) for details.
+
+Tagged builds are packaged automatically by GitHub Actions. Download the latest
+`LanSwitch-v*-win-x64.zip` from the [Releases](../../releases/latest) page, verify it with
+`SHA256SUMS.txt`, extract it and run `LanSwitchApp.exe`.
 
 ## Usage
 
@@ -135,8 +147,10 @@ isolated LAN.
 
 ```
 lan-switch/
-├── .github/workflows/build.yml   # CI: builds the EXE and uploads it as an artifact
+├── .github/workflows/build.yml   # CI: builds EXE, publishes tagged releases
+├── .gitattributes                # line-ending rules
 ├── build.ps1                     # local build script
+├── CHANGELOG.md                  # release history
 ├── dist/                         # build output (ignored by git)
 ├── docs/                         # screenshots
 ├── src/

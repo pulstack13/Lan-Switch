@@ -15,8 +15,11 @@ using System.Windows.Forms;
 [assembly: AssemblyTitle("LAN Switch")]
 [assembly: AssemblyDescription("Switch an Ethernet adapter between LAN-to-LAN static and DHCP")]
 [assembly: AssemblyProduct("LAN Switch")]
-[assembly: AssemblyVersion("2.0.0.0")]
-[assembly: AssemblyFileVersion("2.0.0.0")]
+[assembly: AssemblyCompany("LAN Switch contributors")]
+[assembly: AssemblyCopyright("Copyright (c) 2026 LAN Switch contributors")]
+[assembly: AssemblyInformationalVersion("1.0.0")]
+[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyFileVersion("1.0.0.0")]
 
 namespace LanSwitchApp
 {

@@ -1,0 +1,19 @@
+# Build output
+dist/
+bin/
+obj/
+
+# Local settings and logs
+settings.ini
+*.log
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

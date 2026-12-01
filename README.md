@@ -11,7 +11,6 @@ common configurations with one click:
 No more `netsh` commands, Control Panel trips or manual IPv4 dialog edits. Open the app,
 pick the mode, done.
 
-![LAN Switch screenshot](docs/screenshot.png)
 
 ## Features
 

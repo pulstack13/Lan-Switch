@@ -15,7 +15,6 @@ common configurations with one click:
 No more `netsh` commands, Control Panel trips or manual IPv4 dialog edits. Open the app,
 pick the mode, done.
 
-![LAN Switch screenshot](docs/screenshot.png)
 
 ## Features
 
@@ -30,7 +29,6 @@ pick the mode, done.
   stored in `settings.ini` next to the executable.
 - **Single UAC prompt** — the executable requests administrator rights in its manifest, so
   switching modes inside the app never triggers another prompt.
-- Pinnable to the taskbar.
 - **Log file** at `%LOCALAPPDATA%\LanSwitchApp.log` for troubleshooting.
 
 ## Requirements
@@ -74,9 +72,6 @@ Tagged builds are packaged automatically by GitHub Actions. Download the latest
 4. The status area shows the result. In DHCP mode, if no lease arrives the footer warns you
    to check the cable and router.
 
-### Pin to the taskbar
-
-With the app running, right-click its taskbar icon and choose **Pin to taskbar**.
 
 ### Install (portable)
 

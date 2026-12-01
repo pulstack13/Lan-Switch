@@ -26,7 +26,7 @@ pick the mode, done.
   stored in `settings.ini` next to the executable.
 - **Single UAC prompt** — the executable requests administrator rights in its manifest, so
   switching modes inside the app never triggers another prompt.
-- **English UI**, pinnable to the taskbar.
+- Pinnable to the taskbar.
 - **Log file** at `%LOCALAPPDATA%\LanSwitchApp.log` for troubleshooting.
 
 ## Requirements

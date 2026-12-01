@@ -1,7 +1,5 @@
 
-# Run from the repository root:  powershell -ExecutionPolicy Bypass -File .\build.ps1
-#
-# Requirements: Windows 10/11 with .NET Framework 4.x (csc.exe ships with Windows).
+
 
 $ErrorActionPreference = 'Stop'
 

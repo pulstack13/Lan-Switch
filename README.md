@@ -25,7 +25,6 @@ pick the mode, done.
   stored in `settings.ini` next to the executable.
 - **Single UAC prompt** — the executable requests administrator rights in its manifest, so
   switching modes inside the app never triggers another prompt.
-- Pinnable to the taskbar.
 - **Log file** at `%LOCALAPPDATA%\LanSwitchApp.log` for troubleshooting.
 
 ## Requirements
@@ -61,9 +60,6 @@ The output is `dist\LanSwitchApp.exe`. The build embeds `src\app.ico` and
 4. The status area shows the result. In DHCP mode, if no lease arrives the footer warns you
    to check the cable and router.
 
-### Pin to the taskbar
-
-With the app running, right-click its taskbar icon and choose **Pin to taskbar**.
 
 ### Install (portable)
 
